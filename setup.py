@@ -5,6 +5,11 @@ import time
 from setuptools import setup, find_packages
 from os import chdir, path, environ
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 chdir(path.abspath(path.dirname(__file__)))
 version = __import__("reco_utils.__init__").VERSION
 
@@ -26,7 +31,7 @@ DEPENDENCIES = {
         'azure-cli-core==2.19.1',
         'azure-mgmt-cosmosdb==6.0.0',
         'category_encoders>=1.3.0',
-        'dataclasses>=0.6' + ";python_version<'3.7'",
+        'dataclasses>=0.6' + ";python_version>='3.6';python_version<'3.7'",
         'hyperopt==0.2.5',
         'idna',
         'locustio==0.999',
