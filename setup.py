@@ -5,6 +5,11 @@ import time
 from setuptools import setup, find_packages
 from os import chdir, path, environ
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 chdir(path.abspath(path.dirname(__file__)))
 version = __import__("reco_utils.__init__").VERSION
 
