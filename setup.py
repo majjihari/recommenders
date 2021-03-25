@@ -6,6 +6,11 @@ from setuptools import setup, find_packages
 import time
 from os import environ
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 here = Path(__file__).absolute().parent
 version_data = {}
 with open(here.joinpath("reco_utils", "__init__.py"), "r") as f:
